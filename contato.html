@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="portifolio.css">
+    <link rel="stylesheet" href="index.html">
+
+                     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+                    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+    
+</head>
+<body>
+    <form action="https://formspree.io/f/xovgwnbj"></form>
+
+    <div class="container">
+  <!-- Formulário -->
+    <section class="formulario">
+        <div class="form-texto">
+            <h3>Entre em contato!</h3>
+        </div>
+        <form>
+            <input type="text" placeholder="Nome*" required>
+            <input type="email" placeholder="E-mail*" required>
+            <input type="text" 
+             type="tel" id="celular" name="celular" class="phone_with_ddd" placeholder="00.00000.0000">
+            <input type="text" placeholder="Assunto*" required>
+            <input type="text" placeholder="Mensagem*" required class="mensagem">
+             <button type="submit">Enviar Mensagem</button>
+            
+        </form>
+    </section> 
+    <script>
+      $('.phone_with_ddd').mask('(00) 00000-0000');   
+    </script>  
+</body>
+</html>

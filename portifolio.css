@@ -1,0 +1,181 @@
+body{
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header nav a{
+    margin: 0 10px;
+    font-weight: bold;
+    color: #444;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header nav .active{
+    color: red;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border: 2px solid black;
+}
+
+.titulo-bloco{
+    border: 2px solid black;
+    padding: 25px;
+    width: 50%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.titulo-bloco h1{
+    margin: 0;
+    font-size: 20px;
+}
+
+.slogan{
+    margin-top: 10px;
+}
+
+.foto-bloco{
+    display: inline-block;
+    width: 40%;
+    text-align: center;
+}
+
+.img-bianca{
+display: inline-block;
+width:30%;
+text-align: center;
+border-radius:75%;
+height:100px;
+}
+
+.circulo{
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 50%;
+    line-height: 150px;
+    margin: 15px;
+    font-size: 18px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.foto-texto{
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.titulo-projetos{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 28px;
+    display: flex;
+    
+}
+
+.subtexto{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.grid-projetos{
+    display: grid;
+    gap: 20px;
+}
+
+.card{
+    border: 2px solid black;
+    padding: 20px;
+    height: 100px;
+    text-align: center;
+    font-weight: bold;
+}
+
+footer{
+    margin-top: 40px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 20px;
+}
+.img-7maravilhas{
+width:60vh;
+}
+
+.img-bianca2{
+display: inline-block;
+width:100%;
+text-align: center;
+border-radius:60%;
+height:150px;
+}
+  
+.img-nocode{
+width:55vh;
+}
+
+.img-landingpage{
+width:55vh;
+}
+
+.img-lealphone{
+width:60vh;
+}
+
+.img-lgpd{
+width:60vh;
+}
+
+.img-form{
+width:55vh;
+}
+
+.img-responsivo{
+width:50vh;
+}
+
+/* Formulário */
+.formulario {
+    background-color: #0c18bdb0;
+    color: white;
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.formulario form {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.formulario input {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+.formulario button {
+    background-color: #2e78cc;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+ 
+
+
